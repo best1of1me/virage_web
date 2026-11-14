@@ -1606,6 +1606,10 @@ async function applyReferralCode() {
   const myCode = shortId(userId);
   const value = input.value.trim().toUpperCase();
 
+  if (state.referredBy) {
+    toast("لقد فعّلت كود إحالة سابقاً. لا يمكن استخدام أكثر من كود.", "warning");
+    return;
+  }
   if (!value) {
     toast("يرجى إدخال كود الإحالة أولاً", "warning");
     return;
@@ -1624,7 +1628,7 @@ async function applyReferralCode() {
 
   try {
     const { data, error } = await state.supabase.rpc("get_profile_by_referral", {
-      code: value,
+      ref_code: value,
     });
     if (error) throw error;
 
@@ -1634,22 +1638,31 @@ async function applyReferralCode() {
       return;
     }
 
-    const referrerId = referrer.ref_id;
+    const referrerId = referrer.ref_id ?? referrer.id ?? null;
+    if (!referrerId) {
+      toast("تعذر قراءة بيانات صاحب الكود. حاول مجدداً.", "error");
+      return;
+    }
     if (referrerId === userId) {
       toast("لا يمكنك إحالة نفسك!", "warning");
       return;
     }
 
-    await state.supabase
+    const { error: updateError } = await state.supabase
       .from("profiles")
       .update({ referred_by: referrerId })
       .eq("id", userId);
+    if (updateError) throw updateError;
 
-    await state.supabase.from("referrals").insert({
-      referrer_id: referrerId,
-      referee_id: userId,
-      reward_granted: false,
-    });
+    const { error: insertError } = await state.supabase
+      .from("referrals")
+      .insert({
+        referrer_id: referrerId,
+        referee_id: userId,
+        reward_granted: false,
+      });
+    // 23505 = سجل إحالة موجود مسبقاً، وهو ليس خطأً من ناحية المستخدم
+    if (insertError && insertError.code !== "23505") throw insertError;
 
     state.referredBy = referrerId;
     toast("تم تفعيل كود الإحالة بنجاح", "success");

@@ -175,7 +175,7 @@ class _ReferralPageState extends State<ReferralPage> {
       // 3. البحث عن صاحب الكود بـ referral_code (عبر دالة آمنة لا تكشف بقية الحقول)
       final referrerRow = _firstRow(
         await _supabase
-            .rpc('get_profile_by_referral', params: {'code': codeInput}),
+            .rpc('get_profile_by_referral', params: {'ref_code': codeInput}),
       );
 
       if (referrerRow == null) {
