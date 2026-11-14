@@ -459,7 +459,7 @@ function renderShell() {
 
       <div class="main">
         <header class="topbar">
-          <button class="btn-icon" id="menu-toggle" type="button" aria-label="القائمة">${ICONS.menu}</button>
+          <button class="btn-icon" id="menu-toggle" type="button" aria-label="القائمة" aria-controls="sidebar" aria-expanded="false">${ICONS.menu}</button>
           <div class="brand-name">VIRAGE</div>
           <span class="spacer"></span>
           <button class="btn-icon" id="theme-toggle-mobile" type="button" aria-label="المظهر">${ICONS.moon}</button>
@@ -476,6 +476,9 @@ function renderShell() {
   $$("#sidebar .nav-link").forEach((link) =>
     link.addEventListener("click", closeSidebar),
   );
+  syncSidebarA11y();
+  // بعد استقرار التخطيط (قد يتغيّر عرض النافذة لحظة التحميل)
+  requestAnimationFrame(syncSidebarA11y);
 }
 
 function refreshSideUser() {
@@ -498,11 +501,31 @@ function refreshSideUser() {
 function openSidebar() {
   $("#sidebar")?.classList.add("is-open");
   $("#sidebar-backdrop")?.classList.remove("hidden");
+  syncSidebarA11y();
 }
 
 function closeSidebar() {
   $("#sidebar")?.classList.remove("is-open");
   $("#sidebar-backdrop")?.classList.add("hidden");
+  syncSidebarA11y();
+}
+
+/**
+ * قائمة الهاتف مغلقة افتراضياً: نمنع الوصول إليها بالكيبورد أو قارئ الشاشة
+ * حتى لا يختار المستخدم رابطاً غير مرئي خارج الشاشة.
+ */
+function syncSidebarA11y() {
+  const sidebar = $("#sidebar");
+  const toggle = $("#menu-toggle");
+  if (!sidebar) return;
+
+  const opened = sidebar.classList.contains("is-open");
+  const drawer = !!window.matchMedia?.("(max-width: 900px)")?.matches;
+
+  if (drawer && !opened) sidebar.setAttribute("inert", "");
+  else sidebar.removeAttribute("inert");
+
+  if (toggle) toggle.setAttribute("aria-expanded", String(drawer && opened));
 }
 
 function toggleTheme() {
@@ -2335,6 +2358,12 @@ async function init() {
   media?.addEventListener?.("change", () => {
     if (getThemeMode() === "system") applyTheme("system");
   });
+
+  window
+    .matchMedia?.("(max-width: 900px)")
+    ?.addEventListener?.("change", syncSidebarA11y);
+  // احتياط عند تغيّر المقاس دون حدث matchMedia (مثل تدوير الجهاز)
+  window.addEventListener("resize", syncSidebarA11y);
 
   try {
     if (DEMO) {

@@ -1043,6 +1043,11 @@ html[data-theme="dark"] .textarea {
   align-items: start;
 }
 
+/* يمنع الجداول العريضة من توسيع العمود وتجاوز عرض الشاشة */
+.dash-grid > * {
+  min-width: 0;
+}
+
 .section-title {
   display: flex;
   align-items: center;
@@ -1969,7 +1974,7 @@ html[data-theme="dark"] .skeleton::after {
   }
 
   .dash-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .profile-grid,
@@ -1987,23 +1992,21 @@ html[data-theme="dark"] .skeleton::after {
   .sidebar {
     position: fixed;
     inset-block: 0;
-    inset-inline-start: 0;
+    inset-inline-start: 0; /* في العربية هذا يعني الحافة اليمنى */
     width: 278px;
+    height: 100dvh;
+    overflow-y: auto;
     transform: translateX(-105%);
     transition: transform 0.22s ease;
     box-shadow: var(--shadow-lg);
   }
 
+  /* في العربية تُدفع القائمة خارج الحافة اليمنى، وتعود من اليمين عند الفتح */
   html[dir="rtl"] .sidebar {
-    inset-inline-start: auto;
-    inset-inline-end: 0;
     transform: translateX(105%);
   }
 
-  .sidebar.is-open {
-    transform: translateX(0);
-  }
-
+  .sidebar.is-open,
   html[dir="rtl"] .sidebar.is-open {
     transform: translateX(0);
   }
