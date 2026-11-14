@@ -52,7 +52,6 @@ jobs:
           cp web/icons/Icon-192.png build/site/assets/icon-192.png
           cp web/favicon.png build/site/assets/favicon.png
           cp assets/screenshots/*.jpg build/site/assets/
-          cp -r apk build/site/apk
 
       - uses: actions/upload-pages-artifact@v3
         with:
