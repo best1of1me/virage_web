@@ -1338,8 +1338,8 @@ function drawAnalytics() {
   $("#view").innerHTML = `
     ${pageHead("التحليلات", "نظرة سريعة على أداء الأكواد خلال الفترة المحددة.")}
 
-    <div class="row-wrap" style="margin-bottom:18px">
-      <select class="select" id="period" style="width:auto;min-width:170px">
+    <div class="row-wrap period-row">
+      <select class="select period-select" id="period">
         ${Object.entries(PERIODS)
           .map(
             ([key, p]) =>
@@ -1373,7 +1373,7 @@ function drawAnalytics() {
       </div>
     </div>
 
-    <div class="dash-grid" style="grid-template-columns:minmax(0,1.5fr) minmax(280px,.9fr)">
+    <div class="dash-grid analytics-grid">
       <section class="card">
         <div class="card-head">
           <span class="icon-chip">${ICONS.chart}</span>
