@@ -44,6 +44,7 @@ jobs:
           cp -r build/appold build/site/app-old
           cp site/index.html build/site/index.html
           cp site/index.html build/site/404.html
+          cp site/privacy.html build/site/privacy.html
           # يلغي عامل الخدمة القديم الذي كان يخزّن نسخة Flutter الثقيلة
           cp site/flutter_service_worker.js build/site/flutter_service_worker.js
           cp site/flutter_service_worker.js build/site/app/flutter_service_worker.js

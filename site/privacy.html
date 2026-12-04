@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#0F4C81" />
+    <title>سياسة الخصوصية | VIRAGE</title>
+    <meta
+      name="description"
+      content="سياسة الخصوصية الخاصة بتطبيق وخدمات VIRAGE: ما البيانات التي نجمعها، كيف نستخدمها، وكيف يمكنك طلب حذفها."
+    />
+    <link rel="canonical" href="https://best1of1me.github.io/virage_web/privacy.html" />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/icon-192.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_DZ" />
+    <meta property="og:title" content="سياسة الخصوصية | VIRAGE" />
+    <meta property="og:description" content="سياسة الخصوصية الخاصة بتطبيق وخدمات VIRAGE." />
+    <meta property="og:url" content="https://best1of1me.github.io/virage_web/privacy.html" />
+    <style>
+      :root {
+        --ink: #0f2236;
+        --muted: #5d7185;
+        --brand: #0f4c81;
+        --brand-2: #0b7a75;
+        --paper: #f6f9fc;
+        --card: #ffffff;
+        --line: #dbe7f1;
+        --shadow: 0 10px 30px rgba(15, 34, 54, 0.06);
+        --radius: 18px;
+        --max: 920px;
+      }
+      *, *::before, *::after { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+        color: var(--ink);
+        background: linear-gradient(180deg, #eef5fb 0%, var(--paper) 180px);
+        line-height: 1.85;
+      }
+      a { color: var(--brand); }
+      .wrap { width: min(var(--max), calc(100% - 32px)); margin: 0 auto; }
+      .topbar {
+        padding: 18px 0;
+        border-bottom: 1px solid var(--line);
+        background: rgba(246, 249, 252, 0.9);
+        backdrop-filter: blur(8px);
+        position: sticky;
+        top: 0;
+      }
+      .topbar .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: var(--ink);
+        font-weight: 800;
+        font-size: 20px;
+        letter-spacing: 0.5px;
+      }
+      .brand img { width: 38px; height: 38px; border-radius: 10px; }
+      .back {
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: 1px solid var(--line);
+        background: #fff;
+      }
+      main { padding: 36px 0 56px; }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 32px 28px;
+        box-shadow: var(--shadow);
+        margin-bottom: 22px;
+      }
+      .eyebrow {
+        display: inline-block;
+        color: var(--brand-2);
+        font-weight: 800;
+        font-size: 13px;
+        margin-bottom: 8px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(28px, 5vw, 40px);
+        line-height: 1.25;
+        color: #102a43;
+      }
+      .lead { margin: 0; color: var(--muted); font-size: 17px; max-width: 760px; }
+      .meta {
+        margin-top: 16px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 24px 24px;
+        box-shadow: var(--shadow);
+        margin-bottom: 16px;
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 22px;
+        line-height: 1.4;
+        color: #12314d;
+      }
+      h3 {
+        margin: 18px 0 8px;
+        font-size: 17px;
+        color: #163a5a;
+      }
+      p { margin: 0 0 12px; }
+      p:last-child { margin-bottom: 0; }
+      ul {
+        margin: 8px 0 12px;
+        padding: 0 20px 0 0;
+      }
+      li { margin-bottom: 8px; }
+      .note {
+        background: #f2f8ff;
+        border: 1px solid #d7e8f8;
+        border-radius: 12px;
+        padding: 14px 16px;
+        color: #284a68;
+        margin-top: 10px;
+      }
+      footer {
+        padding: 28px 0 40px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      footer .wrap {
+        border-top: 1px solid var(--line);
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .muted { color: var(--muted); }
+      code {
+        background: #f3f7fa;
+        padding: 1px 6px;
+        border-radius: 6px;
+        font-size: 0.95em;
+        direction: ltr;
+        unicode-bidi: isolate;
+      }
+      @media (max-width: 640px) {
+        .hero, .card { padding: 20px 18px; }
+        .lead { font-size: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="brand" href="./">
+          <img src="assets/icon-192.png" alt="VIRAGE" width="38" height="38" />
+          <span>VIRAGE</span>
+        </a>
+        <a class="back" href="./">العودة إلى الموقع</a>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap">
+        <section class="hero">
+          <span class="eyebrow">VIRAGE</span>
+          <h1>سياسة الخصوصية</h1>
+          <p class="lead">
+            توضّح هذه السياسة كيف تتعامل خدمات <strong>VIRAGE</strong> (بما في ذلك تطبيق الهاتف المحمول ولوحة
+            تحكم مدارس تعليم السياقة على الويب) مع بياناتك عند استخدامك لخدماتنا.
+          </p>
+          <p class="meta">آخر تحديث: <strong>4 ديسمبر 2026</strong></p>
+        </section>
+
+        <section class="card" aria-labelledby="summary">
+          <h2 id="summary">ملخص سريع</h2>
+          <ul>
+            <li>نجمع فقط البيانات اللازمة لتشغيل الحساب والميزات التي تستخدمها.</li>
+            <li>لا نبيع بياناتك الشخصية.</li>
+            <li>لا نخزّن بيانات بطاقتك البنكية؛ تتم معالجة الدفع عبر مزود دفع إلكتروني معتمد.</li>
+            <li>يمكنك طلب الوصول إلى بياناتك أو حذفها عبر قنوات التواصل المذكورة أدناه.</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="data-we-collect">
+          <h2 id="data-we-collect">1. البيانات التي نجمعها</h2>
+
+          <h3>أ. بيانات الحساب</h3>
+          <p>عند تسجيل الدخول (مثل تسجيل الدخول عبر Google)، قد نتلقى معلومات الحساب الأساسية التي يوفّرها مزود تسجيل الدخول، مثل:</p>
+          <ul>
+            <li>الاسم أو اسم العرض.</li>
+            <li>عنوان البريد الإلكتروني.</li>
+            <li>صورة الملف الشخصي (إن وُجدت).</li>
+            <li>معرّف المستخدم الفريد لدى خدمة المصادقة.</li>
+          </ul>
+
+          <h3>ب. بيانات الملف التعريفي لمدرسة تعليم السياقة</h3>
+          <p>إذا كنت تستخدم لوحة المدارس، يمكنك إدخال معلومات مثل:</p>
+          <ul>
+            <li>اسم المدرسة واسم المسؤول.</li>
+            <li>رقم الهاتف والولاية/العنوان.</li>
+            <li>شعار المدرسة (صورة) ووصف المدرسة.</li>
+            <li>موقع المدرسة على الخريطة (الإحداثيات) عند اختيارك حفظ الموقع.</li>
+          </ul>
+
+          <h3>ج. البيانات التي تدخلها داخل الخدمة</h3>
+          <ul>
+            <li>أكواد التفعيل وحالتها (مستخدمة/غير مستخدمة) وبيانات الإحالة المرتبطة بحساب المدرسة.</li>
+            <li>رسائل التواصل التي ترسلها إلينا (مثل الاسم، رقم الهاتف، موضوع الرسالة ونصها).</li>
+            <li>التقييمات والمراجعات التي تختار نشرها (مثل الاسم، التقييم، والتعليق).</li>
+          </ul>
+
+          <h3>د. بيانات الشراء</h3>
+          <p>
+            عند شراء حزم الأكواد، نُرسل إلى الخادم ومزوّد الدفع المعلومات اللازمة لإتمام العملية، مثل معرّف المدرسة،
+            عدد الأكواد، والمبلغ. <strong>لا نجمع ولا نخزّن رقم البطاقة البنكية أو رمز CVV</strong>؛ تتم معالجة الدفع
+            عبر مزود الدفع الإلكتروني المعتمد.
+          </p>
+
+          <h3>هـ. بيانات الموقع (اختيارية)</h3>
+          <p>
+            قد نستخدم موقعك الجغرافي فقط إذا طلبت ذلك صراحةً (مثلاً عند تحديد موقع المدرسة على الخريطة). يمكنك رفض إذن
+            الموقع واستخدام البحث اليدوي أو إدخال الإحداثيات بدلاً من ذلك.
+          </p>
+
+          <h3>و. بيانات تقنية أساسية</h3>
+          <p>
+            قد تجمع البنية التحتية المستضافة (مثل الاستضافة وقواعد البيانات ومزوّد المصادقة) معلومات تقنية أساسية بشكل
+            تلقائي لأغراض التشغيل والأمان، مثل عنوان IP، نوع المتصفح/الجهاز، سجلات الأخطاء، ووقت الطلب.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="how-we-use">
+          <h2 id="how-we-use">2. كيف نستخدم البيانات</h2>
+          <ul>
+            <li>إنشاء حسابك وإدارة تسجيل الدخول.</li>
+            <li>تشغيل ميزات لوحة المدرسة (إدارة الأكواد، الإحالات، الملف التعريفي، التحليلات، التواصل).</li>
+            <li>معالجة طلبات شراء الأكواد والتحقق من حالة الدفع ومنح الأكواد/المكافآت المستحقة.</li>
+            <li>الرد على رسائل الدعم والاستفسارات.</li>
+            <li>تحسين أداء الخدمة واكتشاف الأعطال ومنع الإساءة أو الاحتيال.</li>
+            <li>الامتثال للالتزامات القانونية عند الحاجة.</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="sharing">
+          <h2 id="sharing">3. مشاركة البيانات</h2>
+          <p>لا نبيع بياناتك الشخصية. قد نشارك البيانات بالقدر اللازم فقط مع الجهات التالية:</p>
+          <ul>
+            <li><strong>Google</strong>: عند استخدام تسجيل الدخول عبر Google (للمصادقة).</li>
+            <li><strong>Supabase</strong>: لتخزين البيانات والمصادقة واستضافة الملفات (مثل صور الملفات الشخصية/الشعارات).</li>
+            <li><strong>مزود الدفع الإلكتروني المعتمد</strong>: لمعالجة عمليات الدفع بأمان. يخضع الدفع لسياسة الخصوصية وشروط مزود الدفع.</li>
+            <li><strong>خدمات الخرائط/العناوين</strong>: مثل OpenStreetMap/Nominatim عند البحث عن عنوان أو تحويل الإحداثيات إلى عنوان، وذلك فقط عند استخدامك لميزة الخريطة.</li>
+            <li><strong>مزوّدو الاستضافة والبنية التحتية</strong>: لتشغيل الموقع والخادم (مثل GitHub Pages وRender) ضمن الحدود اللازمة للتشغيل.</li>
+          </ul>
+          <p>قد نكشف عن معلومات إذا طُلب منا ذلك قانونياً أو لحماية حقوق المستخدمين والخدمة.</p>
+        </section>
+
+        <section class="card" aria-labelledby="security">
+          <h2 id="security">4. أمن البيانات</h2>
+          <p>
+            نتخذ إجراءات تقنية وتنظيمية معقولة لحماية البيانات، بما في ذلك استخدام اتصالات HTTPS وضوابط وصول على مستوى
+            الخدمة وقاعدة البيانات. ومع ذلك، لا يوجد نظام نقل أو تخزين إلكتروني آمن بنسبة 100%.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="retention">
+          <h2 id="retention">5. الاحتفاظ بالبيانات</h2>
+          <p>
+            نحتفظ بالبيانات طالما كان الحساب نشطاً أو بالقدر اللازم لتقديم الخدمة، وتسوية المدفوعات، والرد على الدعم،
+            والامتثال للالتزامات القانونية. عند طلب حذف الحساب/البيانات، سنحذف أو نُجهّل البيانات الشخصية للحذف خلال مدة
+            معقولة، ما لم يكن الاحتفاظ ببعض السجلات مطلوباً قانونياً أو لأغراض أمنية مشروعة (مثل سجلات المعاملات).
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="rights">
+          <h2 id="rights">6. حقوقك وخياراتك</h2>
+          <ul>
+            <li><strong>الوصول والتصحيح:</strong> يمكنك مراجعة وتعديل معلومات ملفك من داخل لوحة التحكم.</li>
+            <li><strong>حذف الحساب أو البيانات:</strong> يمكنك طلب حذف حسابك والبيانات المرتبطة به عبر التواصل معنا (انظر القسم 9).</li>
+            <li><strong>إلغاء إذن الموقع:</strong> يمكنك إيقاف صلاحية الموقع من إعدادات المتصفح أو الجهاز.</li>
+            <li><strong>تسجيل الخروج:</strong> يمكنك تسجيل الخروج في أي وقت من داخل التطبيق/اللوحة.</li>
+          </ul>
+          <div class="note">
+            <strong>طلب حذف الحساب:</strong> أرسل طلباً يتضمن البريد الإلكتروني المستخدم في الحساب واسم المدرسة (إن وُجد)،
+            وسنتحقق من الهوية ثم نعالج الطلب. قد نحتفظ بسجلات محدودة للمعاملات عند الضرورة القانونية أو المحاسبية.
+          </div>
+        </section>
+
+        <section class="card" aria-labelledby="children">
+          <h2 id="children">7. خصوصية الأطفال</h2>
+          <p>
+            خدمات VIRAGE موجهة للجمهور العام وللمترشحين لامتحان رخصة السياقة ومدارس تعليم السياقة. لا نستهدف عمداً جمع
+            بيانات شخصية من الأطفال دون السن القانوني المطلوب للموافقة وفق القوانين المعمول بها. إذا اعتقدت أن طفلاً قد
+            قدّم لنا بيانات شخصية بشكل غير مناسب، تواصل معنا لحذفها.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="third-parties">
+          <h2 id="third-parties">8. روابط وخدمات طرف ثالث</h2>
+          <p>
+            قد تحتوي خدماتنا على روابط أو تكاملات مع خدمات خارجية (مثل Google أو مزود الدفع أو خرائط OpenStreetMap).
+            تخضع هذه الخدمات لسياساتها وشروطها الخاصة، وننصحك بمراجعتها.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="contact">
+          <h2 id="contact">9. التواصل معنا</h2>
+          <p>
+            إذا كانت لديك أسئلة حول هذه السياسة أو أردت طلب حذف بياناتك/حسابك، يمكنك التواصل معنا عبر:
+          </p>
+          <ul>
+            <li>صفحة <strong>«تواصل معنا»</strong> داخل لوحة التحكم في VIRAGE.</li>
+            <li>البريد الإلكتروني للدعم الظاهر في صفحة التطبيق على Google Play / قناة الدعم الرسمية الخاصة بـ VIRAGE.</li>
+          </ul>
+          <p class="muted">
+            ملاحظة للمطوّر: استبدل هذا السطر ببريد دعم رسمي قبل نشر النسخة النهائية إذا رغبت في ذكر بريد صريح داخل السياسة
+            (مثال: <code>support@example.com</code>).
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="changes">
+          <h2 id="changes">10. التغييرات على هذه السياسة</h2>
+          <p>
+            قد نحدّث سياسة الخصوصية من وقت لآخر. سننشر أي نسخة محدّثة على هذه الصفحة مع تعديل تاريخ «آخر تحديث». استمرارك
+            في استخدام الخدمة بعد نشر التحديث يعني الاطلاع على النسخة الجديدة.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div>© 2026 VIRAGE. جميع الحقوق محفوظة.</div>
+        <div><a href="./">الصفحة الرئيسية</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
